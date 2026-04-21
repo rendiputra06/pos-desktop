@@ -1,0 +1,24 @@
+
+   InvalidArgumentException
+
+  Unable to find observer: App\Observers\StockTransactionObserver
+
+  at vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasEvents.php:123
+    119▕         if (class_exists($class)) {
+    120▕             return $class;
+    121▕         }
+    122▕
+  ➜ 123▕         throw new InvalidArgumentException('Unable to find observer: '.$class);
+    124▕     }
+    125▕
+    126▕     /**
+    127▕      * Get the observable event names.
+
+      [2m+2 vendor frames [22m
+
+  3   app/Providers/AppServiceProvider.php:24
+      Illuminate\Database\Eloquent\Model::observe()
+      [2m+7 vendor frames [22m
+
+  11  [internal]:0
+      Illuminate\Foundation\Application::Illuminate\Foundation\{closure}()
